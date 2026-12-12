@@ -1,97 +1,102 @@
 # Kuura
 
-**Kevyt ja kaunis työpöytä Windowsille.** Kuura tuo koneeseen siistin telakan, widgetit, yläreunan saaren,
-ohjauskeskuksen ja oman aloitusvalikon, ja se pysyy silti niin kevyenä, ettei sitä huomaa taustalla.
+**A light, good-looking desktop for Windows.** Kuura gives your PC a clean dock, desktop widgets, a top
+island, a control center and its own Start menu, and it stays so light that you won't notice it running.
 
-![Kuura työpöydällä](kuvat/tyopoyta.jpg)
+![Kuura on the desktop](kuvat/desktop.jpg)
 
-### [⬇ Lataa Kuura](https://github.com/US213/Kuura/releases/latest/download/Kuura.exe)
+### [⬇ Download Kuura](https://github.com/US213/Kuura/releases/latest/download/Kuura.exe)
 
-Linkistä tulee aina uusin versio. Ilmainen, ei mainoksia, ei tiliä.
-
----
-
-## Asennus
-
-1. **Lataa** `Kuura.exe` yllä olevasta linkistä.
-2. **Kaksoisklikkaa** sitä. Kuura asentaa itsensä omaan kansioonsa ja käynnistyy. Järjestelmänvalvojan
-   oikeuksia ei tarvita.
-3. Jos Windows sanoo *"Windows suojasi tietokoneesi"*, valitse **Lisätietoja** → **Suorita silti**.
-   Ilmoitus tulee, koska Kuura on pieni oma ohjelma, jolla ei ole maksullista allekirjoitusta.
-
-Haluatko, että Kuura on päällä aina kun avaat koneen? Ota käyttöön **Asetukset → Yleiset → Käynnistä
-Windowsin mukana**.
-
-## Mitä Kuurassa on
-
-![Telakka](kuvat/telakka.png)
-
-- **Telakka** – lempiohjelmat näytön alareunaan. Kuvakkeet suurenevat hiiren alla, avoimet ohjelmat näkyvät
-  pisteenä, ja telakka voi piiloutua itsestään. Tiedoston tai kansion saa telakkaan Resurssienhallinnan
-  hiiren oikean painikkeen valikosta. Kuura voi korvata Windowsin tehtäväpalkin kokonaan.
-- **Widgetit** – kello, kalenteri, sää, maailmankello, päivälaskuri, ajastin, muistiinpano, tehtävät,
-  musiikki, kuva, järjestelmä, verkko, levyt, pikakuvakkeet, pelit, viimeisimmät tiedostot ja maapallo.
-  Jokaisessa on kolme kokoa, ja ne asettuvat siististi ruudukkoon.
-- **Yläreunan saari** – soiva musiikki, äänenvoimakkuuden ja kirkkauden muutokset sekä kello näytön
-  yläreunassa.
-- **Aloitusvalikko** – haku sovelluksiin, asetuksiin ja tiedostoihin. Win-näppäin avaa Kuuran valikon tai
-  halutessa koko näytön sovellusruudukon.
-- **Ohjauskeskus** – Wi-Fi, Bluetooth, ääni, tumma tila, näyttökuva ja lukitus yhdellä klikkauksella.
-- **Taustakuvat** – päivän kuva vaihtuu halutessa itsestään, valittavana on aiheita (luonto, avaruus,
-  vuoret…), tai voit käyttää omaa kuvaa. Lukitusnäyttö saa saman tyylin ilman Windowsin mainoksia.
-- **Valot ja tuulettimet** – jos koneessa on RGB-valoja tai ohjattavia tuulettimia, Kuura löytää ne ja niitä
-  voi säätää suoraan ohjauskeskuksesta. Jos ei ole, kohtaa ei näytetä ollenkaan.
-- **Peli- ja videotila** – Kuura väistyy, kun peli tai video on koko näytöllä.
-- **Kevennä Windowsia** – halutessa Kuura sulkee Windowsin raskaita osia, kuten Windowsin omat widgetit
-  ja turhan taustatoiminnan.
-- **Kolme kieltä** – suomi, svenska ja English.
-
-| Aloitusvalikko | Ohjauskeskus |
-|---|---|
-| ![Aloitusvalikko](kuvat/aloitus.jpg) | ![Ohjauskeskus](kuvat/ohjauskeskus.jpg) |
-
-| Widgetit | Asetukset |
-|---|---|
-| ![Widgettigalleria](kuvat/widgetit.png) | ![Asetukset](kuvat/asetukset.jpg) |
-
-## Kevyt
-
-Kuura on tehty Windowsin omilla työkaluilla. Siinä ei ole selainmoottoria eikä ylimääräisiä taustaohjelmia.
-Testikoneella se käynnistyy noin puolessa sekunnissa ja käyttää noin 70 Mt muistia. Widget tekee työtä
-vain silloin, kun se on työpöydällä.
-
-## Päivittyy itsestään
-
-Kuura katsoo tältä sivulta muutaman tunnin välein, onko uutta versiota. Uusi versio ladataan taustalla ja
-otetaan käyttöön huomaamatta, kun et käytä konetta. Kaikki asetukset säilyvät. Jos uusi versio ei jostain
-syystä käynnistyisi, Kuura palaa itse edelliseen versioon.
-
-Päivityksen voi tarkistaa myös käsin: **Asetukset → Tietoja → Tarkista päivitykset**.
-
-## Yksityisyys
-
-Kuura ei kerää tietojasi eikä lähetä niitä minnekään. Se ottaa yhteyttä verkkoon vain näissä tilanteissa:
-
-| Mihin | Miksi |
-|---|---|
-| GitHub | päivitysten tarkistus |
-| Open-Meteo | sää, jos sääwidget on käytössä |
-| Bing ja wallhaven | taustakuvat, jos valitset niitä |
-| NASA | maapallowidgetin kuva, jos widget on käytössä |
-| ipapi.co / ipinfo.io | maa kielen valintaan, kerran ensimmäisellä käynnistyskerralla |
-
-Asetukset ovat vain omalla koneellasi kansiossa `%APPDATA%\Kuura`.
-
-## Poistaminen
-
-1. Ota pois **Asetukset → Yleiset → Käynnistä Windowsin mukana**.
-2. Paina **Asetukset → Tietoja → Lopeta Kuura**. Windowsin tehtäväpalkki palaa.
-3. Poista kansiot `%LOCALAPPDATA%\Programs\Kuura` ja `%APPDATA%\Kuura`.
-
-## Vaatimukset
-
-Windows 10 tai 11. Muuta ei tarvita.
+The link always gives you the latest version. Free, no ads, no account.
 
 ---
 
-Taustakuva kuvissa on tehty Kuuralle. [Lataa se itsellesi](kuvat/kuura-taustakuva.jpg).
+## Installing
+
+1. **Download** `Kuura.exe` from the link above.
+2. **Double-click** it. Kuura installs itself into its own folder and starts. No administrator rights are
+   needed.
+3. If Windows says *"Windows protected your PC"*, choose **More info** → **Run anyway**. The warning appears
+   because Kuura is a small independent program without a paid code-signing certificate.
+
+Want Kuura to be there every time you turn on your PC? Switch on **Settings → General → Start with
+Windows**.
+
+Kuura speaks Finnish, Swedish and English and picks the language from your computer. You can change it in
+**Settings → General**.
+
+## What's in Kuura
+
+![The dock](kuvat/dock.png)
+
+- **Dock** – your favourite apps at the bottom of the screen. Icons grow under the mouse, open apps get a
+  dot, and the dock can hide itself. Files and folders can be pinned from File Explorer's right-click menu.
+  Kuura can replace the Windows taskbar completely.
+- **Widgets** – clock, calendar, weather, world clock, countdown, timer, note, to-do, music, picture,
+  system, network, disks, shortcuts, games, recent files and Earth. Each comes in three sizes and they snap
+  neatly into a grid.
+- **Top island** – what's playing, volume and brightness changes, and a clock at the top of the screen.
+- **Start menu** – search apps, settings and files. The Windows key opens Kuura's menu, or a full-screen
+  app grid if you prefer.
+- **Control center** – Wi-Fi, Bluetooth, sound, dark mode, screenshot and lock in one click.
+- **Wallpapers** – a new picture of the day automatically if you like, topics to choose from (nature,
+  space, mountains…), or your own picture. The lock screen gets the same look, without Windows' ads.
+- **Lights and fans** – if your PC has RGB lighting or controllable fans, Kuura finds them and you can
+  adjust them right from the control center. If it doesn't, the section isn't shown at all.
+- **Game and video mode** – Kuura steps aside when a game or video is full screen.
+- **Lighten Windows** – if you want, Kuura closes heavy parts of Windows it replaces, such as Windows' own
+  widgets and needless background activity.
+- **Three languages** – suomi, svenska and English.
+
+| Start menu | Control center |
+|---|---|
+| ![Start menu](kuvat/start.jpg) | ![Control center](kuvat/control-center.jpg) |
+
+| Widgets | Settings |
+|---|---|
+| ![Widget gallery](kuvat/widgets.png) | ![Settings](kuvat/settings.jpg) |
+
+## Light
+
+Kuura is built with Windows' own tools. There is no browser engine inside and no extra background
+programs. On the test machine it starts in about half a second and uses about 70 MB of memory. A widget
+only does work while it is on the desktop.
+
+## Updates itself
+
+Every few hours Kuura checks this page for a new version. The new version is downloaded in the background
+and switched to unnoticed while you're not using the PC. All your settings stay. If a new version should
+fail to start for some reason, Kuura goes back to the previous one by itself.
+
+You can also check by hand: **Settings → About → Check for updates**.
+
+## Privacy
+
+Kuura doesn't collect your data or send it anywhere. It only goes online in these cases:
+
+| Where | Why |
+|---|---|
+| GitHub | checking for updates |
+| Open-Meteo | weather, if the weather widget is in use |
+| Bing and wallhaven | wallpapers, if you choose them |
+| NASA | the Earth widget's picture, if the widget is in use |
+| ipapi.co / ipinfo.io | your country for the language, once on the very first start |
+
+Your settings stay on your own computer, in the folder `%APPDATA%\Kuura`.
+
+## Uninstalling
+
+Open **Settings → About → Remove Kuura…**. Kuura asks you twice to make sure, so a slip of the mouse
+does nothing. Then it removes itself completely: the program, all its settings, starting with Windows and
+its right-click menu item. Windows settings Kuura changed are put back and the Windows taskbar returns.
+
+OpenRGB and FanControl, if Kuura installed them for your lights and fans, are programs of their own and
+stay. You can remove them in Windows Settings under Apps.
+
+## Requirements
+
+Windows 10 or 11. Nothing else.
+
+---
+
+The wallpaper in the pictures was made for Kuura. [Download it for yourself](kuvat/kuura-wallpaper.jpg).
