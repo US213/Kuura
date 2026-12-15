@@ -30,14 +30,15 @@ Kuura speaks Finnish, Swedish and English and picks the language from your compu
 ![The dock](kuvat/dock.png)
 
 - **Dock** – your favourite apps at the bottom of the screen. Icons grow under the mouse, open apps get a
-  dot, and the dock can hide itself. Files and folders can be pinned from File Explorer's right-click menu.
-  Kuura can replace the Windows taskbar completely.
+  dot, a running game shows up with its own name and icon, and the dock can hide itself. Files and folders
+  can be pinned from File Explorer's right-click menu. A small power button opens shut down, restart and
+  sleep. Kuura can replace the Windows taskbar completely.
 - **Widgets** – clock, calendar, weather, world clock, countdown, timer, note, to-do, music, picture,
-  system, network, disks, shortcuts, games, recent files and Earth. Each comes in three sizes and they snap
+  system, network, disks, shortcuts, apps and websites, games, recent files and Earth. Each comes in three sizes and they snap
   neatly into a grid.
 - **Top island** – what's playing, volume and brightness changes, and a clock at the top of the screen.
-- **Start menu** – search apps, settings and files. The Windows key opens Kuura's menu, or a full-screen
-  app grid if you prefer.
+- **Start menu** – search apps, settings and files. Opens with the Windows key or the
+  first icon in the dock, and has a one-click shut down button.
 - **Control center** – Wi-Fi, Bluetooth, sound, dark mode, screenshot and lock in one click.
 - **Wallpapers** – a new picture of the day automatically if you like, topics to choose from (nature,
   space, mountains…), or your own picture. The lock screen gets the same look, without Windows' ads.
@@ -80,6 +81,7 @@ Kuura doesn't collect your data or send it anywhere. It only goes online in thes
 | Open-Meteo | weather, if the weather widget is in use |
 | Bing and wallhaven | wallpapers, if you choose them |
 | NASA | the Earth widget's picture, if the widget is in use |
+| Websites you add yourself | the site's own icon, once, when you add it to a widget |
 | ipapi.co / ipinfo.io | your country for the language, once on the very first start |
 
 Your settings stay on your own computer, in the folder `%APPDATA%\Kuura`.
