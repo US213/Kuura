@@ -31,8 +31,8 @@ Kuura speaks Finnish, Swedish and English and picks the language from your compu
 
 - **Dock** – your favourite apps at the bottom of the screen. Icons grow under the mouse, open apps get a
   dot, a running game shows up with its own name and icon, and the dock can hide itself. Files and folders
-  can be pinned from File Explorer's right-click menu. A small power button opens shut down, restart and
-  sleep. Kuura can replace the Windows taskbar completely.
+  can be pinned from File Explorer's right-click menu. Hold the mouse over an icon to see live previews
+  of its windows. A small power button opens shut down, restart and sleep. Kuura can replace the Windows taskbar completely.
 - **Widgets** – clock, calendar, weather, world clock, countdown, timer, note, to-do, music, picture,
   system, network, disks, shortcuts, apps and websites, games, recent files and Earth. Each comes in three sizes and they snap
   neatly into a grid.
@@ -41,7 +41,9 @@ Kuura speaks Finnish, Swedish and English and picks the language from your compu
   first icon in the dock, and has a one-click shut down button.
 - **Control center** – Wi-Fi, Bluetooth, sound, dark mode, screenshot and lock in one click.
 - **Wallpapers** – a new picture of the day automatically if you like, topics to choose from (nature,
-  space, mountains…), or your own picture. The lock screen gets the same look, without Windows' ads.
+  space, mountains…), a search of your own, or your own picture. The lock screen gets the same look, without Windows' ads.
+- **Animated wallpapers** – ten moving backgrounds drawn by your graphics card, from silk and northern lights to
+  a planet and dunes. They stop by themselves when a window covers the desktop or a game is running.
 - **Lights and fans** – if your PC has RGB lighting or controllable fans, Kuura finds them and you can
   adjust them right from the control center. If it doesn't, the section isn't shown at all.
 - **Game and video mode** – Kuura steps aside when a game or video is full screen.
@@ -80,7 +82,7 @@ Kuura doesn't collect your data or send it anywhere. It only goes online in thes
 | GitHub | checking for updates |
 | Open-Meteo | weather, if the weather widget is in use |
 | Bing and wallhaven | wallpapers, if you choose them |
-| NASA | the Earth widget's picture, if the widget is in use |
+| NASA | pictures of the Earth, if you use the Earth widget or the Planet wallpaper |
 | Websites you add yourself | the site's own icon, once, when you add it to a widget |
 | ipapi.co / ipinfo.io | your country for the language, once on the very first start |
 
