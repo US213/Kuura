@@ -28,17 +28,23 @@ The Linux and Mac files are on the [downloads page](https://github.com/US213/Kuu
 | Live previews of open windows in the dock | ✓ | ✓ |
 | Eighteen ready styles, your own colours, glass, fonts and buttons, *Surprise me* | ✓ | ✓ |
 | 3D glass clock that bends the wallpaper behind it | ✓ | ✓ |
-| Sixteen animated wallpapers, remade to look more real | ✓ | ✓ |
+| Twenty-seven animated wallpapers, the newest are an autumn forest with falling leaves, a snowy Christmas square, a rainy evening in an Italian village, an evening harbour, a rocky beach, a crackling fireplace and a snowy forest | ✓ | ✓ |
+| New widgets: a real night sky for where you live, reminders you type in plain words, your own calendar's events, a photo slideshow, air quality and pollen, device batteries, currencies, stopwatch, sun and moon, electricity price, news and daily habits | ✓ | ✓ |
+| New clocks: a gold pocket watch, a twin-bell alarm clock on a shelf, neon tubes on a brick wall, brass ship's clock, LEDs glowing through walnut, wooden wall clock, LCD clock, wristwatch, nixie tubes, flip clock and a clock in words | ✓ | ✓ |
+| New glass: fish scale, basket weave, honeycomb, glass block, rippled, bubbled, reeded, raindrops, ice, hammered and cut crystal | ✓ | ✓ |
+| Keep the computer awake with one click | ✓ | ✓ |
+| Color picker and microphone mute | ✓ | |
 | Wallpaper search from the web and a new picture every day | ✓ | ✓ |
 | Widgets on several screens, each stays on its own screen | ✓ | ✓ |
-| Search that finds settings and files, calculates and converts units | ✓ | ✓ |
+| Search that finds settings and files, calculates and converts units and currencies | ✓ | ✓ |
 | Wi-Fi, Bluetooth and brightness, if the computer has them | ✓ | ✓ |
 | One icon per app, notification counters, background programs, Win+1…9 | ✓ | |
 | Picture and name of the show or video playing in your browser | ✓ | |
-| Separate volume for every app | ✓ | |
-| Timers from the search box, shown in the top island | ✓ | |
-| Games, apps and websites as widgets | ✓ | apps only |
-| Dark mode at sunset, backup of all settings | ✓ | |
+| Separate volume for every app | ✓ | Linux |
+| Timers from the search box, shown in the top island | ✓ | ✓ |
+| Games, recent files, network and Earth widgets | ✓ | ✓ |
+| Websites as widgets | ✓ | |
+| Dark mode at sunset, backup of all settings | ✓ | ✓ |
 | RGB lights and fans | ✓ | |
 
 ---
@@ -87,29 +93,30 @@ This list is about Kuura for Windows. See [what the Linux and Mac version has](#
   can be pinned from File Explorer's right-click menu. Hold the mouse over an icon to see live previews
   of its windows, or scroll over it to switch between them. A small power button opens shut down, restart and sleep. Kuura can replace the Windows taskbar completely.
 - **Widgets** – clock, calendar, weather, world clock, countdown, timer, note, to-do, music, picture,
-  system, network, disks, shortcuts, apps and websites, games, recent files and Earth. Each comes in three sizes and they snap
+  system, network, disks, shortcuts, apps and websites, games, recent files, Earth, sun and moon, electricity price, air quality and pollen, news, habits, currencies, a stopwatch, the batteries of your headphones, mouse, keyboard and controller, and the next events of your own calendar (paste its iCal address). The picture widget can also play a slideshow of a folder. In the reminders widget (or the search) you just type *tomorrow 15:30 call mum* and Kuura tells you on time. The calendar shows public holidays and week numbers. Each comes in three sizes and they snap
   neatly into a grid.
 - **Glass clock** – the clock widget can be real 3D glass, drawn by your graphics card, that bends the wallpaper behind it.
+- **More clocks** – a gold pocket watch, a twin-bell alarm clock, neon tubes on a brick wall, a brass ship's clock, LED digits glowing through walnut, a wooden wall clock in sunlight, an LCD clock, a steel wristwatch, glowing nixie tubes, a flip clock and a clock that tells the time in words.
 - **Music and video** – the music widget shows the picture and name of the show or video playing in your browser, for
   example on Netflix, YouTube, Twitch or Yle Areena. When you play a game, it shows the game and how long you have played.
 - **Styles** – eighteen ready looks, from light and paper to neon, gold and retro. Mix your own from eighteen colours,
-  nine kinds of glass, sixteen fonts, five button shapes and six desktop layouts, save it, or press *Surprise me*.
+  twenty kinds of glass, sixteen fonts, five button shapes and six desktop layouts, save it, or press *Surprise me*.
 - **Everything the taskbar does** – one icon per app however many windows it has, recent files and tasks in the right-click
   menu, notifications with a counter, background programs, keyboard language, show desktop and Win+1…9.
 - **Top island** – what's playing with a bar you can drag to any point in the song, a running timer, volume and
   brightness, and a clock at the top of the screen. Scroll over it to change the volume. It also tells you when a
   timer is done or a laptop's battery is low.
 - **Start menu** – search apps, settings and files, even with a typo. It also calculates (`200+10%`), converts
-  units (`10 km to mi`), starts a timer (`timer 10 min`) and locks or shuts down the PC. Opens with the Windows key or
+  units (`10 km to mi`) and currencies (`100 usd to eur`), starts a timer (`timer 10 min`) and locks or shuts down the PC. Opens with the Windows key or
   the first icon in the dock, and has a one-click shut down button.
-- **Control center** – Wi-Fi, Bluetooth, sound, dark mode, screenshot and lock in one click. The sound page has a
-  separate volume for every app.
+- **Control center** – Wi-Fi, Bluetooth, sound, dark mode, screenshot and lock in one click. Keep the PC awake, mute the
+  microphone or pick any color from the screen. The sound page has a separate volume for every app.
 - **Dark mode at night** – if you like, Windows turns dark at sunset and light again at sunrise.
 - **Backup** – save the dock, widgets, notes and all settings to one file and bring them back on any PC.
 - **Wallpapers** – a new picture of the day automatically if you like, topics to choose from (nature,
   space, mountains…), a search of your own, or your own picture. The lock screen gets the same look, without Windows' ads.
-- **Animated wallpapers** – sixteen moving backgrounds drawn by your graphics card, from a sunset sea and northern lights to
-  a black hole and a snowy cabin. They stop by themselves when a window covers the desktop or a game is running.
+- **Animated wallpapers** – twenty-seven moving backgrounds drawn by your graphics card, from a sunset sea and northern lights to
+  a misty forest, a waterfall and the Moon. They stop by themselves when a window covers the desktop or a game is running.
 - **Lights and fans** – if your PC has RGB lighting or controllable fans, Kuura finds them and you can
   adjust them right from the control center. If it doesn't, the section isn't shown at all.
 - **Game and video mode** – Kuura steps aside when a game or video is full screen.
@@ -131,15 +138,21 @@ This list is about Kuura for Windows. See [what the Linux and Mac version has](#
 
 The Linux and Mac version is new, so it is still a beta. It has:
 
-- the **dock** with open windows, live previews and auto-hide
-- **widgets** in three sizes, also on several screens, with photos and the 3D glass clock
-- the **top island** with music, volume, brightness, Wi-Fi and Bluetooth
-- the **Start menu** that searches apps, settings and files, calculates and converts units
-- all eighteen **styles** and sixteen **animated wallpapers**, and wallpapers from the web
+- the **dock** with open windows, live previews and auto-hide. Drag the icons to change their order
+- **game and video mode**: Kuura steps aside when something is full screen
+- **widgets** in three sizes, also on several screens, with games, recent files, network, Earth, sun and moon, electricity price, air quality, news, habits, currencies, stopwatch, device batteries, calendar events, reminders, the night sky, photo slideshows and all the clocks
+- the **top island** with music, volume, brightness, Wi-Fi, Bluetooth, a running timer and battery notices
+- the **Start menu** that searches apps, settings and files, calculates, converts units, starts timers, takes a screenshot
+  and locks or shuts down the computer
+- **dark mode at sunset** and a **backup** of all settings in one file
+- all eighteen **styles** and twenty-seven **animated wallpapers**, and wallpapers from the web
 - **automatic updates**, just like on Windows
 
+On Linux you can open the Start menu with a key of your own: add a keyboard shortcut in your desktop's settings that runs
+`~/.local/bin/kuura --start`.
+
 RGB lights, fans and the things that replace parts of Windows are only in the Windows version. The Linux and Mac
-version also uses more memory, about 170–230 MB.
+version also uses more memory, about 170–260 MB.
 
 ## Light
 
@@ -162,8 +175,12 @@ Kuura doesn't collect your data or send it anywhere. It only goes online in thes
 | Where | Why |
 |---|---|
 | GitHub | checking for updates |
-| Open-Meteo | weather, if the weather widget is in use |
+| Open-Meteo | weather, air quality and pollen, if the weather or air quality widget is in use |
+| Your own calendar address | your events, only if you paste an iCal address into the events widget |
 | Bing and wallhaven | wallpapers, if you choose them |
+| European Central Bank (ecb.europa.eu) | exchange rates, if you use the currency widget or convert currencies in search |
+| energy-charts.info | electricity prices, if you use the electricity widget |
+| Yle, SVT, BBC, NASA or your own feed | headlines, if you use the news widget |
 | NASA | pictures of the Earth, if you use the Earth widget or the Planet wallpaper |
 | Websites you add yourself | the site's own icon, once, when you add it to a widget |
 | ipapi.co / ipinfo.io | your country for the language, once on the very first start |
@@ -191,3 +208,23 @@ Windows 10 or 11, a 64-bit Linux desktop, or macOS 13 or newer. Nothing else.
 ---
 
 The wallpaper in the pictures was made for Kuura. [Download it for yourself](kuvat/kuura-wallpaper.jpg).
+
+The Milky Way in the night sky widget is a picture by NASA/Goddard Space Flight Center Scientific Visualization Studio (Gaia DR2: ESA/Gaia/DPAC).
+
+<details>
+<summary>The stars and constellations come from d3-celestial (licence)</summary>
+
+Copyright (c) 2015, Olaf Frohn
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+</details>
