@@ -28,12 +28,15 @@ The Linux and Mac files are on the [downloads page](https://github.com/US213/Kuu
 | Live previews of open windows in the dock | ✓ | ✓ |
 | Eighteen ready styles, your own colours, glass, fonts and buttons, *Surprise me* | ✓ | ✓ |
 | 3D glass clock that bends the wallpaper behind it | ✓ | ✓ |
-| Twenty-seven animated wallpapers, the newest are an autumn forest with falling leaves, a snowy Christmas square, a rainy evening in an Italian village, an evening harbour, a rocky beach, a crackling fireplace and a snowy forest | ✓ | ✓ |
-| New widgets: a real night sky for where you live, reminders you type in plain words, your own calendar's events, a photo slideshow, air quality and pollen, device batteries, currencies, stopwatch, sun and moon, electricity price, news and daily habits | ✓ | ✓ |
-| New clocks: a gold pocket watch, a twin-bell alarm clock on a shelf, neon tubes on a brick wall, brass ship's clock, LEDs glowing through walnut, wooden wall clock, LCD clock, wristwatch, nixie tubes, flip clock and a clock in words | ✓ | ✓ |
-| New glass: fish scale, basket weave, honeycomb, glass block, rippled, bubbled, reeded, raindrops, ice, hammered and cut crystal | ✓ | ✓ |
+| Preview of every choice under the mouse: styles, colors, glass, fonts, clocks, widgets and wallpapers | ✓ | ✓ |
+| Thirty-eight animated wallpapers, the newest are a misty headland at dawn, an afterglow over a rocky shore, a sunny canal in Venice, the sun setting over a sea of clouds, a mountain meadow under rolling clouds, a desert road at sunset, the Milky Way over a rocky desert, a waterfall in a turquoise pool, a sunset over the lagoon of Venice, a misty morning meadow at sunrise, a garden pond with swimming koi, an autumn forest with falling leaves, a snowy Christmas square, a rainy evening in an Italian village, an evening harbour, a rocky beach, a crackling fireplace and a snowy forest | ✓ | ✓ |
+| Wallpaper settings behind the gear button for animated wallpapers: 10–144 frames per second, resolution, smoothing, glow, shadows, light rays, and rules for when the wallpaper rests | ✓ | ✓ |
+| Fully close or restart a background app with a right click in the control center | ✓ | – |
+| New widgets: the chance of northern lights where you live, a picture of the day from Wikimedia Commons, sound bars that move to your music, the programs that load your computer the most, when the rain starts and stops, the year as dots, a focus timer that takes turns with work and breaks, a QR code of any link, text or Wi-Fi for your phone, a calculator, a real night sky for where you live, reminders you type in plain words, your own calendar's events, a photo slideshow, air quality and pollen, device batteries, currencies, stopwatch, sun and moon, electricity price, news and daily habits | ✓ | ✓ |
+| New clocks: a hand-painted porcelain plate, a mint-green retro kitchen clock on a tiled wall, an aircraft clock in a cockpit panel, a tower clock lit from behind, a glowing hi-fi display in brushed steel, a vinyl record on a walnut wall, a concrete clock with copper numbers, a marble clock with golden hands, a glowing station clock on a night street, a wall clock with a swinging pendulum, a gear clock with turning brass and copper wheels, a gold pocket watch, a twin-bell alarm clock on a shelf, neon tubes on a brick wall, brass ship's clock, LEDs glowing through walnut, wooden wall clock, LCD clock, wristwatch, nixie tubes, flip clock and a clock in words | ✓ | ✓ |
+| New glass: pressed flowers, contour lines, lighthouse lens, fish scale, basket weave, honeycomb, glass block, rippled, bubbled, reeded, raindrops, ice, hammered and cut crystal | ✓ | ✓ |
 | Keep the computer awake with one click | ✓ | ✓ |
-| Color picker and microphone mute | ✓ | |
+| Copy text from anything on the screen, color picker and microphone mute | ✓ | |
 | Wallpaper search from the web and a new picture every day | ✓ | ✓ |
 | Widgets on several screens, each stays on its own screen | ✓ | ✓ |
 | Search that finds settings and files, calculates and converts units and currencies | ✓ | ✓ |
@@ -93,14 +96,14 @@ This list is about Kuura for Windows. See [what the Linux and Mac version has](#
   can be pinned from File Explorer's right-click menu. Hold the mouse over an icon to see live previews
   of its windows, or scroll over it to switch between them. A small power button opens shut down, restart and sleep. Kuura can replace the Windows taskbar completely.
 - **Widgets** – clock, calendar, weather, world clock, countdown, timer, note, to-do, music, picture,
-  system, network, disks, shortcuts, apps and websites, games, recent files, Earth, sun and moon, electricity price, air quality and pollen, news, habits, currencies, a stopwatch, the batteries of your headphones, mouse, keyboard and controller, and the next events of your own calendar (paste its iCal address). The picture widget can also play a slideshow of a folder. In the reminders widget (or the search) you just type *tomorrow 15:30 call mum* and Kuura tells you on time. The calendar shows public holidays and week numbers. Each comes in three sizes and they snap
+  system, network, disks, shortcuts, apps and websites, games, recent files, Earth, sun and moon, what happened on this day in history, train departures in Finland, electricity price, air quality and pollen, news, habits, currencies, a stopwatch, a focus timer with your daily total, the year as dots, a calculator, a QR code your phone can read (a link, text or Wi-Fi), the batteries of your headphones, mouse, keyboard and controller, and the next events of your own calendar (paste its iCal address). The picture widget can also play a slideshow of a folder. In the reminders widget (or the search) you just type *tomorrow 15:30 call mum* and Kuura tells you on time. A countdown can repeat every year, and typing *qr* and a link in the search shows its code. The search can also shut the computer down later (*shut down 30 min* or *sleep 1 h*); a minute before, Kuura asks if you want more time. Typing *keep on top* (or the dock menu) keeps a window above the others on Windows. Typing *todo buy milk* adds it to your task list. Typing *volume 30* or *brightness 60* sets the level straight away. It also makes a strong password (*password 20*), throws a die (*dice*), opens a web address you type, and tells the week number (*week 12*), how far a date is (*24.12.*) and the time elsewhere (*time tokyo*). It also converts colours (*#ff8800*) and tells the computer's network address (*ip*) and uptime (*uptime*). The calendar shows public holidays and week numbers. Each comes in three sizes and they snap
   neatly into a grid.
 - **Glass clock** – the clock widget can be real 3D glass, drawn by your graphics card, that bends the wallpaper behind it.
-- **More clocks** – a gold pocket watch, a twin-bell alarm clock, neon tubes on a brick wall, a brass ship's clock, LED digits glowing through walnut, a wooden wall clock in sunlight, an LCD clock, a steel wristwatch, glowing nixie tubes, a flip clock and a clock that tells the time in words.
+- **More clocks** – a hand-painted porcelain plate, a mint-green retro kitchen clock on a tiled wall, an aircraft clock in a cockpit panel, a tower clock glowing at night, a hi-fi display, a vinyl record, a concrete clock, a marble clock, a glowing station clock, a wooden wall clock with a swinging brass pendulum, a gear clock whose wheels really turn, a gold pocket watch, a twin-bell alarm clock, neon tubes on a brick wall, a brass ship's clock, LED digits glowing through walnut, a wooden wall clock in sunlight, an LCD clock, a steel wristwatch, glowing nixie tubes, a flip clock and a clock that tells the time in words.
 - **Music and video** – the music widget shows the picture and name of the show or video playing in your browser, for
   example on Netflix, YouTube, Twitch or Yle Areena. When you play a game, it shows the game and how long you have played.
 - **Styles** – eighteen ready looks, from light and paper to neon, gold and retro. Mix your own from eighteen colours,
-  twenty kinds of glass, sixteen fonts, five button shapes and six desktop layouts, save it, or press *Surprise me*.
+  thirty-one kinds of glass, sixteen fonts, five button shapes and six desktop layouts, save it, or press *Surprise me*.
 - **Everything the taskbar does** – one icon per app however many windows it has, recent files and tasks in the right-click
   menu, notifications with a counter, background programs, keyboard language, show desktop and Win+1…9.
 - **Top island** – what's playing with a bar you can drag to any point in the song, a running timer, volume and
@@ -115,7 +118,9 @@ This list is about Kuura for Windows. See [what the Linux and Mac version has](#
 - **Backup** – save the dock, widgets, notes and all settings to one file and bring them back on any PC.
 - **Wallpapers** – a new picture of the day automatically if you like, topics to choose from (nature,
   space, mountains…), a search of your own, or your own picture. The lock screen gets the same look, without Windows' ads.
-- **Animated wallpapers** – twenty-seven moving backgrounds drawn by your graphics card, from a sunset sea and northern lights to
+- **See before you choose** – hold the mouse over a style, color, glass, font, clock, widget or wallpaper and a small desktop shows
+  what it would look like, with your own wallpaper and your own icons.
+- **Animated wallpapers** – thirty-eight moving backgrounds drawn by your graphics card, from a sunset sea and northern lights to
   a misty forest, a waterfall and the Moon. They stop by themselves when a window covers the desktop or a game is running.
 - **Lights and fans** – if your PC has RGB lighting or controllable fans, Kuura finds them and you can
   adjust them right from the control center. If it doesn't, the section isn't shown at all.
@@ -140,12 +145,12 @@ The Linux and Mac version is new, so it is still a beta. It has:
 
 - the **dock** with open windows, live previews and auto-hide. Drag the icons to change their order
 - **game and video mode**: Kuura steps aside when something is full screen
-- **widgets** in three sizes, also on several screens, with games, recent files, network, Earth, sun and moon, electricity price, air quality, news, habits, currencies, stopwatch, device batteries, calendar events, reminders, the night sky, photo slideshows and all the clocks
+- **widgets** in three sizes, also on several screens, with games, recent files, network, Earth, sun and moon, what happened on this day in history, train departures in Finland, electricity price, air quality, news, habits, currencies, stopwatch, focus timer, year in dots, busiest programs, sound bars, rain forecast, northern lights, calculator, QR codes, device batteries, calendar events, reminders, the night sky, photo slideshows, the picture of the day and all the clocks
 - the **top island** with music, volume, brightness, Wi-Fi, Bluetooth, a running timer and battery notices
 - the **Start menu** that searches apps, settings and files, calculates, converts units, starts timers, takes a screenshot
   and locks or shuts down the computer
 - **dark mode at sunset** and a **backup** of all settings in one file
-- all eighteen **styles** and twenty-seven **animated wallpapers**, and wallpapers from the web
+- all eighteen **styles** and thirty-eight **animated wallpapers**, and wallpapers from the web
 - **automatic updates**, just like on Windows
 
 On Linux you can open the Start menu with a key of your own: add a keyboard shortcut in your desktop's settings that runs
